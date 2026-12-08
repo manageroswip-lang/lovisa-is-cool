@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>About Lovisa</title>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Mono&display=swap" rel="stylesheet">
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: #0a0a0a;
+        color: #f2f2f2;
+        font-family: 'Space Mono', monospace;
+        padding: 6vw;
+        box-sizing: border-box;
+      }
+      nav {
+        display: flex;
+        gap: 2rem;
+        margin-bottom: 15vh;
+      }
+      nav a {
+        color: #f2f2f2;
+        text-decoration: none;
+        text-transform: uppercase;
+        letter-spacing: 0.2em;
+        font-size: 0.9rem;
+      }
+      nav a:hover, nav a.active {
+        color: #c6ff00;
+      }
+      .small {
+        font-size: 1.2rem;
+        letter-spacing: 0.3em;
+        text-transform: uppercase;
+        color: #888;
+        margin: 0 0 1rem 0;
+      }
+      h1 {
+        font-family: 'Anton', sans-serif;
+        font-size: 13vw;
+        line-height: 0.9;
+        text-transform: uppercase;
+        margin: 0;
+        transform: rotate(-3deg);
+      }
+      .outline {
+        color: transparent;
+        -webkit-text-stroke: 2px #f2f2f2;
+      }
+      .acid {
+        color: #c6ff00;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/about.html" class="active">About</a>
+    </nav>
+    <p class="small">No, you don't understand.</p>
+    <h1>Lovisa is <span class="outline">really</span> <span class="acid">cool.</span></h1>
+  </body>
+</html>
