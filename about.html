@@ -10,11 +10,23 @@
         background: #0a0a0a;
         color: #f2f2f2;
         font-family: 'Space Mono', monospace;
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
         padding: 6vw;
         box-sizing: border-box;
+      }
+      nav {
+        display: flex;
+        gap: 2rem;
+        margin-bottom: 15vh;
+      }
+      nav a {
+        color: #f2f2f2;
+        text-decoration: none;
+        text-transform: uppercase;
+        letter-spacing: 0.2em;
+        font-size: 0.9rem;
+      }
+      nav a:hover, nav a.active {
+        color: #c6ff00;
       }
       .small {
         font-size: 1.2rem;
@@ -38,16 +50,14 @@
       .acid {
         color: #c6ff00;
       }
-      a {
-        color: #c6ff00;
-        margin-top: 3rem;
-        font-size: 1rem;
-      }
     </style>
   </head>
   <body>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/about.html" class="active">About</a>
+    </nav>
     <p class="small">No, you don't understand.</p>
     <h1>Lovisa is <span class="outline">really</span> <span class="acid">cool.</span></h1>
-    <a href="/">← back home</a>
   </body>
 </html>
